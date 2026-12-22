@@ -30,15 +30,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "latest"
+          hugo-version: "0.128.0"
           extended: true
-          
-      - name: Install Dart Sass
-        run: |
-          mkdir -p "$HOME/.local"
-          curl -fsSL https://github.com/sass/dart-sass/releases/download/2.1.0/dart-sass-2.1.0-linux-x64.tar.gz -o /tmp/dart-sass.tar.gz
-          tar -xzf /tmp/dart-sass.tar.gz -C "$HOME/.local"
-          echo "$HOME/.local/dart-sass" >> "$GITHUB_PATH"
 
       - name: Build
         run: hugo --minify
