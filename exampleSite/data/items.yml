@@ -1,19 +1,16 @@
-title : "Items"
-content: |
-  This is an <strong>Items</strong> element, and it's basically just a grid for organizing items of various types. You can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-items">details</a>).
-style: "style1 medium onscroll-fade-in"
+title : "Skills and Strengths"
 items:
   # feature item loop
   - name : "Research"
-    content : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit."
+    content : "AI-mediated communication, cross-cultural interactions, and polarization."
     style : "solid style2 major fa-desktop"
 
   # feature item loop
   - name : "Language"
-    content : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit."
+    content : "R (Statistical Analysis), Premiere Pro, Adobe Photoshop <br><br>English, Korean, Spanish"
     style : "solid style2 major fa-cog"
     
   # feature item loop
-  - name : "Speaking"
-    content : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit."
+  - name : "Public Engagement"
+    content : "Volunteer facilitator at FIUTS for 2 years, <br>fostering cross-cultural dialogue and connecting with local youth through a Pen Pal Program."
     style : "solid style2 major fa-save"
