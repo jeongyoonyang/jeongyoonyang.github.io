@@ -1,16 +1,15 @@
-title : "Skills and Strengths"
-items:
-  # feature item loop
-  - name : "Research"
-    content : "AI-mediated communication, cross-cultural interactions, and polarization. 1 year of ongoing experience as a TA/RA @ Yonsei"
-    style : "solid style2 major fa-desktop"
+title: "Skills and Strengths"
+style: "style1 medium"
 
-  # feature item loop
-  - name : "Language"
-    content : "R (Statistical Analysis), Premiere Pro, Adobe Photoshop English, Korean, Spanish"
-    style : "solid style2 major fa-cog"
-    
-  # feature item loop
-  - name : "Public Engagement"
-    content : "Volunteer facilitator at FIUTS for 2 years, fostering cross-cultural dialogue and connecting with local youth through a Pen Pal Program."
-    style : "solid style2 major fa-save"
+items:
+  - name: "Research"
+    content: "AI-mediated communication, cross-cultural interactions, and polarization.<br><br>One year of experience as a TA/RA @ Yonsei."
+    style: "solid style2 major fa-chart-bar"
+
+  - name: "Software | Languages"
+    content: "R (Statistical Analysis), Adobe Photoshop, Adobe Premiere Pro<br><br>English, Korean, Spanish"
+    style: "solid style2 major fa-cog"
+
+  - name: "Public Engagement"
+    content: "Volunteer facilitator at FIUTS (2023–2025), fostering cross-cultural dialogue and connecting with local youth through a Pen Pal Program."
+    style: "solid style2 major fa-globe"
