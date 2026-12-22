@@ -11,8 +11,8 @@ content: |
 pictures:
   - title: "Books"
     content: "Through books and my work in the library, I developed a strong understanding of the importance of text and language."
-    image: "images/gallery/fulls/books.jpg"
     thumb: "images/gallery/thumbs/books.jpg"
+    image: "images/gallery/fulls/books.jpg"
     button: "see more"
 
   - title: "Life in Seattle"
