@@ -2,15 +2,15 @@ title : "Skills and Strengths"
 items:
   # feature item loop
   - name : "Research"
-    content : "AI-mediated communication, cross-cultural interactions, and polarization. <br><br>1 year of ongoing experience as a TA/RA @ Yonsei"
+    content : "AI-mediated communication, cross-cultural interactions, and polarization. 1 year of ongoing experience as a TA/RA @ Yonsei"
     style : "solid style2 major fa-desktop"
 
   # feature item loop
   - name : "Language"
-    content : "R (Statistical Analysis), Premiere Pro, Adobe Photoshop <br><br>English, Korean, Spanish"
+    content : "R (Statistical Analysis), Premiere Pro, Adobe Photoshop English, Korean, Spanish"
     style : "solid style2 major fa-cog"
     
   # feature item loop
   - name : "Public Engagement"
-    content : "Volunteer facilitator at FIUTS for 2 years, <br>fostering cross-cultural dialogue and connecting with local youth through a Pen Pal Program."
+    content : "Volunteer facilitator at FIUTS for 2 years, fostering cross-cultural dialogue and connecting with local youth through a Pen Pal Program."
     style : "solid style2 major fa-save"
