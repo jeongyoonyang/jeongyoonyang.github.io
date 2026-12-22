@@ -3,13 +3,13 @@ style: "style1 medium"
 
 items:
   - name: "Research"
-    content: "AI-mediated communication, cross-cultural interactions, and polarization.<br><br>One year of experience as a TA/RA @ Yonsei."
+    content: "AI-mediated communication, cross-cultural interactions, and polarization.<br><br>One year of experience as a TA/RA @Yonsei."
     style: "solid style2 major fa-chart-bar"
 
   - name: "Languages"
-    content: "R (Statistical Analysis), Adobe Photoshop, Adobe Premiere Pro<br><br>English, Korean, Spanish"
+    content: "R (Statistical Analysis), Adobe Premiere Pro, Adobe Photoshop<br><br>English, Korean, Spanish"
     style: "solid style2 major fa-cog"
 
   - name: "Public Engagement"
-    content: "Volunteer facilitator at FIUTS (2023–2025), fostering cross-cultural dialogue and connecting with local youth through a Pen Pal Program<br><br>Currently volunteering @ JOINUS KOREA (NGO)."
+    content: "Volunteered as facilitator at FIUTS, fostering cross-cultural dialogue and connecting with local youth through a Pen Pal Program<br><br>Currently volunteering @JOINUS KOREA (NGO)."
     style: "solid style2 major fa-globe"
