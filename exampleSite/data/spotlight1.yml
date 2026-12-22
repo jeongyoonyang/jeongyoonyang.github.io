@@ -1,7 +1,7 @@
 ####################### Spotlight #########################
 style: "style1 orient-right content-align-left image-position-center onscroll-image-fade-in"
 id: "first"
-title : "Spotlight"
+title : "Content Creation"
 content: |
   Through my international experiences, I have developed a strong interest in multiculturalism and how people from diverse backgrounds communicate and learn from one another.
 image: "images/phone.jpg"
