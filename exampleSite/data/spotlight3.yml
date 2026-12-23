@@ -1,7 +1,17 @@
 ####################### Spotlight #########################
 style: "style1 orient-right content-align-left image-position-center onscroll-image-fade-in"
-id: "first"
-title : "Research & Inquiry"
+id: "third"
+title: "Research & Academic Experience"
 content: |
-  And yes, this is another <strong>Spotlight</strong> element, and it's also here because I need to fill a bit of space. Naturally, like any other spotlight, you can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-spotlight">details</a>).
-image: "images/peace.jpg"
+  <br>
+  <strong>[AI & Society]</strong>
+  <br>
+  My research explores how <strong>AI and digital platforms shape cultural and political polarization</strong>.
+  Currently working as a TA and RA at <a href="https://comm.yonsei.ac.kr/" target="_blank" rel="noopener noreferrer">Yonsei University</a>, with one year of academic experience.
+  <br><br>
+  <strong>[Academic & Professional Recognition]</strong>
+  <br>
+  Over two years of experience in metadata management and MARC cataloging at <a href="https://lib.uw.edu/" target="_blank" rel="noopener noreferrer">University of Washington Libraries</a>.
+  Awarded the <strong>2024 UW Libraries Student Employee Scholarship ($1,000)</strong> and graduated <strong>Summa Cum Laude</strong> with two B.A. degrees.
+  <br><br>
+image: "images/research.jpg"
