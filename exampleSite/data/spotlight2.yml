@@ -1,6 +1,12 @@
 ####################### Spotlight #########################
 style: "style1 orient-left content-align-left image-position-center onscroll-image-fade-in"
-title : "Global Communication"
+id: "second"
+title: "Global Communication"
 content: |
-  This is also a <strong>Spotlight</strong> element, and it's here because this demo would look a bit empty with just one spotlight. Like all spotlights, you can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-spotlight">details</a>).
-image: "images/diversity.jpg"
+  <br>
+  <strong>[Cross-Cultural Engagement]</strong>
+  <br>
+  Facilitated weekly cross-cultural discussions at <a href="https://www.fiuts.org/" target="_blank" rel="noopener noreferrer">FIUTS</a> (2023–2025) and connected with local students through the <a href="https://www.fiuts.org/be-a-pen-pal" target="_blank" rel="noopener noreferrer">Pen Pal Program</a>.
+  Currently volunteering in administrative support at <a href="https://linktr.ee/joinuskorea" target="_blank" rel="noopener noreferrer">JOINUS KOREA</a>, a language and cultural exchange NGO.
+  <br><br>
+image: "images/global.jpg"
