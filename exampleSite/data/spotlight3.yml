@@ -3,7 +3,6 @@ style: "style1 orient-right content-align-left image-position-center onscroll-im
 id: "third"
 title: "Research & Academic Experience"
 content: |
-  <br>
   <strong>[AI & Society]</strong>
   <br>
   My research explores how <strong>AI and digital platforms shape cultural and political polarization</strong>.
@@ -13,5 +12,4 @@ content: |
   <br>
   About 3 years of experience in metadata management and MARC cataloging at <a href="https://lib.uw.edu/" target="_blank" rel="noopener noreferrer">University of Washington Libraries</a>.
   Awarded the <strong>2024 UW Libraries Student Employee Scholarship ($1,000)</strong> and graduated <strong>Summa Cum Laude</strong> with two B.A. degrees.
-  <br><br>
 image: "images/hankang.jpg"
