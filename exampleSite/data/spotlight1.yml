@@ -3,7 +3,6 @@ style: "style1 orient-right content-align-left image-position-center onscroll-im
 id: "first"
 title: "Digital Media & Content Creation"
 content: |
-  <br>
   <strong>[Storytelling]</strong>
   <br>
   Nearly <strong>4 years of experience</strong> in social media management at <a href="https://www.instagram.com/kojobs.uw/" target="_blank" rel="noopener noreferrer">KOJOBS UW</a>.
@@ -12,5 +11,4 @@ content: |
   <strong>[Content Creator]</strong>
   <br>
   Running <a href="https://www.youtube.com/@lattedesoja" target="_blank" rel="noopener noreferrer">Latte de Soja</a>, a personal YouTube channel that connects cultures through music recommendations, introducing <strong>global pop to Korean audiences and K-pop to international listeners.</strong>
-  <br><br>
 image: "images/phone.jpg"
