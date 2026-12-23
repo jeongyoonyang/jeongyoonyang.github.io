@@ -3,7 +3,6 @@ style: "style1 orient-left content-align-left image-position-center onscroll-ima
 id: "second"
 title: "Global Communication"
 content: |
-  <br>
   <strong>[Bringing Different Perspectives Together]</strong>
   <br>
   As a facilitator at <a href="https://www.fiuts.org/" target="_blank" rel="noopener noreferrer">FIUTS</a>, I led weekly discussions among students from diverse cultural backgrounds and engaged with local school students through the <a href="https://www.fiuts.org/be-a-pen-pal" target="_blank" rel="noopener noreferrer">Pen Pal Program</a>, fostering <strong>intercultural understanding and community connections.</strong>
@@ -12,5 +11,4 @@ content: |
   <br>
   As a Korean language tutor for <strong>Damso (담소)</strong>, a program organized by <a href="https://www.instagram.com/ksa_uw/" target="_blank" rel="noopener noreferrer">KSA UW</a>, I provided personalized one-on-one Korean lessons.
   At our final gathering, we celebrated the end of the program by <strong>sharing Korean food and culture.</strong>
-  <br><br>
 image: "images/ramen.jpg"
