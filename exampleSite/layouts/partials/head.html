@@ -1,42 +1,80 @@
 <head>
-	<title>{{ .Site.Title }}</title>
+    <title>{{ .Site.Title }}</title>
 
-	<!-- Favicon (always load) -->
-	<link rel="icon" href="/logo.jpg" type="image/jpeg">
+    <!-- Favicon -->
+    <link rel="icon" href="/logo.jpg" type="image/jpeg">
 
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<meta name="description" content="">
-	<meta name="author" content="">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="description" content="">
+    <meta name="author" content="">
 
-	<!-- (optional) If your theme uses this, you can keep it, but it's no longer needed -->
-	{{ if .Site.Params.favicon }}
-	{{ partial "favicon" }}
-	{{ end }}
+    <!-- Theme Favicon -->
+    {{ if .Site.Params.favicon }}
+    {{ partial "favicon" }}
+    {{ end }}
 
-	<!-- CSS (Hugo Pipes) -->
-	{{ $style := resources.Get "sass/main.scss"
-		| resources.ExecuteAsTemplate "scss/main.scss" .
-		| toCSS (dict "targetPath" "css/main.min.css" "enableSourceMap" false "outputStyle" "compressed")
-		| fingerprint
-	}}
-	<link rel="stylesheet" href="{{ $style.Permalink }}">
+    <!-- CSS (Hugo Pipes) -->
+    {{ $style := resources.Get "sass/main.scss"
+        | resources.ExecuteAsTemplate "scss/main.scss" .
+        | toCSS (dict "targetPath" "css/main.min.css" "enableSourceMap" false "outputStyle" "compressed")
+        | fingerprint
+    }}
+    <link rel="stylesheet" href="{{ $style.Permalink }}">
 
-	{{ $noscript := resources.Get "sass/noscript.scss"
-		| resources.ExecuteAsTemplate "noscript.scss" .
-		| toCSS (dict "targetPath" "css/noscript.min.css" "enableSourceMap" false "outputStyle" "compressed")
-		| fingerprint
-	}}
-	<noscript><link rel="stylesheet" href="{{ $noscript.Permalink }}"></noscript>
+    {{ $noscript := resources.Get "sass/noscript.scss"
+        | resources.ExecuteAsTemplate "noscript.scss" .
+        | toCSS (dict "targetPath" "css/noscript.min.css" "enableSourceMap" false "outputStyle" "compressed")
+        | fingerprint
+    }}
+    <noscript>
+        <link rel="stylesheet" href="{{ $noscript.Permalink }}">
+    </noscript>
 
-	<!-- FontAwesome CSS -->
-	{{ range .Site.Params.asset.fontawesome_css -}}
-		<link rel="stylesheet" href="{{ . | absURL }}">
-	{{- end }}
+    <!-- FontAwesome CSS -->
+    {{ range .Site.Params.asset.fontawesome_css -}}
+        <link rel="stylesheet" href="{{ . | absURL }}">
+    {{- end }}
 
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-	<link rel="stylesheet" href="/css/custom.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/custom.css">
+
+    <!-- Spotlight Spacing -->
+    <style>
+        .spotlight.style1 > .content {
+            padding: 3rem 4rem;
+        }
+
+        .spotlight.style1 > .content h2 {
+            margin-bottom: 1rem;
+        }
+
+        .spotlight.style1 > .content p {
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        /* Tablet */
+        @media screen and (max-width: 980px) {
+            .spotlight.style1 > .content {
+                padding: 2.5rem 2.5rem;
+            }
+        }
+
+        /* Mobile */
+        @media screen and (max-width: 736px) {
+            .spotlight.style1 > .content {
+                padding: 2rem 1.5rem;
+            }
+
+            .spotlight.style1 > .content h2 {
+                margin-bottom: 0.75rem;
+            }
+        }
+    </style>
 </head>
